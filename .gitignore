@@ -2,3 +2,7 @@ venv/
 __pycache__/
 *.pyc
 .vscode/
+
+# Corpus (se descarga del Campus Virtual + crawler)
+corpus/*
+!corpus/.gitkeep
