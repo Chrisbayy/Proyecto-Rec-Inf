@@ -6,3 +6,5 @@ __pycache__/
 # Corpus (se descarga del Campus Virtual + crawler)
 corpus/*
 !corpus/.gitkeep
+
+index_saved.html
